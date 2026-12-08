@@ -22,7 +22,7 @@ public final class StackData {
     public static boolean hasCustomDataKey(@Nullable ItemStack stack, String key) {
         if (stack == null) return false;
         CustomData data = stack.get(DataComponents.CUSTOM_DATA);
-        return data != null && data.contains(key);
+        return data != null && data.copyTag().contains(key);
     }
 
     /** A copy of the whole custom_data tag, or null when the stack has none. */
