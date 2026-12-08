@@ -1,0 +1,44 @@
+{
+  "model": {
+    "type": "minecraft:range_dispatch",
+    "property": "armored_elytra:type",
+    "entries": [
+      {
+        "threshold": 1,
+        "model": { "type": "minecraft:model", "model": "armored_elytra:item/netherite_armored_elytra" }
+      },
+      {
+        "threshold": 2,
+        "model": { "type": "minecraft:model", "model": "armored_elytra:item/diamond_armored_elytra" }
+      },
+      {
+        "threshold": 3,
+        "model": { "type": "minecraft:model", "model": "armored_elytra:item/golden_armored_elytra" }
+      },
+      {
+        "threshold": 4,
+        "model": { "type": "minecraft:model", "model": "armored_elytra:item/iron_armored_elytra" }
+      },
+      {
+        "threshold": 5,
+        "model": { "type": "minecraft:model", "model": "armored_elytra:item/chainmail_armored_elytra" }
+      },
+      {
+        "threshold": 6,
+        "model": {
+          "type": "minecraft:model",
+          "model": "armored_elytra:item/leather_armored_elytra",
+          "tints": [
+            { "type": "armored_elytra:leather" }
+          ]
+        }
+      }
+    ],
+    "fallback": {
+      "type": "minecraft:condition",
+      "property": "minecraft:broken",
+      "on_false": { "type": "minecraft:model", "model": "minecraft:item/elytra" },
+      "on_true": { "type": "minecraft:model", "model": "minecraft:item/elytra_broken" }
+    }
+  }
+}

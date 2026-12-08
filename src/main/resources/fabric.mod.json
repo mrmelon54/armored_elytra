@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 1,
+  "id": "armored_elytra",
+  "version": "${version}",
+  "name": "Armored Elytra",
+  "description": "${description}",
+  "authors": [
+    "MrMelon54"
+  ],
+  "contact": {
+    "homepage": "https://mrmelon54.com/minecraft/armored-elytra",
+    "sources": "https://github.com/mrmelon54/armored_elytra",
+    "issues": "https://github.com/mrmelon54/armored_elytra/issues"
+  },
+  "license": "GPL-3.0-only",
+  "icon": "icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.mrmelon54.ArmoredElytra.ArmoredElytra"
+    ]
+  },
+  "mixins": [
+    "armored_elytra.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "fabric-api": "*",
+    "minecraft": "~26.3",
+    "java": ">=25"
+  }
+}
