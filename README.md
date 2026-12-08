@@ -1,5 +1,5 @@
 # Armored Elytra
-
+This is a fork of MrMelon54's Armored Elytra mod updated for 26.3
 [![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/W7W1607S8)
 
 Logo made by [@CarbonGhost](https://github.com/CarbonGhost)
